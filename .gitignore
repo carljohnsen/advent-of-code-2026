@@ -5,3 +5,7 @@ target
 *.pdb
 **/mutants.out*/
 rustc-ice-*.txt
+
+# Hidden files
+.*
+!.gitignore
